@@ -86,7 +86,7 @@ export const MEMORIES = [
     date: '2026-12-01', // placeholder: set a moment that marks it
     dateText: 'Forever',
     highlight: 'I love you always and forever.',
-    img: '/assets/us.jgp',
+    img: '/assets/us.jpg',
     page: 'right',
     at: [240, 150],
     letter: [
