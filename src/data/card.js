@@ -16,7 +16,7 @@ export const MEMORIES = [
     label: 'Yuki the Fluffy', // heading shown on the page, in front of the object
     labelAt: [74, 392],
     date: '2026-04-01', // placeholder: April 2026, set the real day
-    img: './assets/yuki.jpg',
+    img: '/assets/yuki.jpg',
     highlight: 'I love him, and I love you.',
     dateText: 'April 2026', // shown instead of the full date
     page: 'left',
@@ -36,7 +36,7 @@ export const MEMORIES = [
     date: '2026-09-01', // placeholder: set the day she started
     dateText: 'September 2026',
     highlight: 'So go out there and live it to the fullest. I cannot wait to see every page you write.',
-    img: './assets/college.jpg',
+    img: '/assets/college.jpg',
     page: 'left',
     at: [150, 200],
     letter: [
@@ -53,7 +53,7 @@ export const MEMORIES = [
     date: '2026-10-01', // placeholder: set the real day
     dateText: 'October 2026',
     highlight: 'I hope you make the very best use of it.',
-    img: './assets/laptop.jpg',
+    img: '/assets/laptop.jpg',
     page: 'right',
     at: [150, 330],
     letter: [
@@ -69,7 +69,7 @@ export const MEMORIES = [
     date: '2026-10-01', // placeholder: set the real day
     dateText: 'October 2026',
     highlight: 'I hope every photo you take on it reminds you of how much you are loved.',
-    img: './assets/iPhone.jpg',
+    img: '/assets/iPhone.jpg',
     page: 'right',
     at: [160, 200],
     letter: [
@@ -86,7 +86,7 @@ export const MEMORIES = [
     date: '2026-12-01', // placeholder: set a moment that marks it
     dateText: 'Forever',
     highlight: 'I love you always and forever.',
-    img: './assets/us.jgp',
+    img: '/assets/us.jgp',
     page: 'right',
     at: [240, 150],
     letter: [
